@@ -1,0 +1,8 @@
+src/
+.env
+.env.example
+tsconfig.json
+node_modules/
+.git/
+.vscode/
+*.log
