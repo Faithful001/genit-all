@@ -44,7 +44,8 @@ yarn global add genit-all
     Create a `.env` file in the directory where you plan to run `genit-all` (e.g., your project root) and add your API key:
 
     ```dotenv
-    GOOGLE_API_KEY=YOUR_GEMINI_API_KEY_HERE
+    GEMINI_API_KEY="your gemini api key"
+    GEMINI_MODEL="your gemini model"
     ```
 
     **Important**: Never commit your `.env` file or API keys to version control. Make sure `.env` is included in your `.gitignore`.
